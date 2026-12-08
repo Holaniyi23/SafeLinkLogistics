@@ -1,0 +1,1 @@
+export default function Coverage(){return(<div className="section container"><h1>Coverage</h1><h2>USA</h2><p>Nationwide.</p><h2>United Kingdom</h2><p>UK-wide.</p><h2>Europe</h2><p>Major European markets.</p></div>);}

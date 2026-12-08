@@ -1,0 +1,2 @@
+.story { max-width: 700px; }
+.values { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); }

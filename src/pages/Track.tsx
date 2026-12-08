@@ -1,0 +1,1 @@
+export default function Track(){return(<div className="section container"><h1>Track Shipment</h1><p>Tracking coming soon. Enter a number to see demo.</p><input placeholder="Tracking number" /><button className="btn btn-primary" style={{marginTop:8}}>Track</button></div>);}

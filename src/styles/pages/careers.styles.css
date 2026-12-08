@@ -1,0 +1,2 @@
+.role-list { display: flex; flex-direction: column; gap: 12px; }
+.search-box { max-width: 400px; margin-bottom: 16px; }

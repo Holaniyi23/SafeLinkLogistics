@@ -1,0 +1,1 @@
+export default function Services(){return(<div className="section container"><h1>Services</h1><ul><li>Domestic and international freight</li><li>Parcel and express delivery</li><li>Warehousing and fulfilment</li><li>Supply chain management</li><li>Last-mile delivery</li><li>Customs and cross-border support</li><li>Shipment tracking</li></ul></div>);}

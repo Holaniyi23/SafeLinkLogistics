@@ -1,0 +1,38 @@
+@import "./components/layout.styles.css";
+@import "./components/button.styles.css";
+@import "./components/card.styles.css";
+@import "./components/form.styles.css";
+
+@import "./pages/home.styles.css";
+@import "./pages/about.styles.css";
+@import "./pages/services.styles.css";
+@import "./pages/coverage.styles.css";
+@import "./pages/track.styles.css";
+@import "./pages/quote.styles.css";
+@import "./pages/careers.styles.css";
+@import "./pages/apply.styles.css";
+@import "./pages/privacy.styles.css";
+@import "./pages/terms.styles.css";
+@import "./pages/notfound.styles.css";
+
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; padding: 0; }
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #1A1A1A;
+  background: #FFFFFF;
+  line-height: 1.6;
+}
+a { color: #0B3D91; text-decoration: none; }
+a:hover { text-decoration: underline; }
+img { max-width: 100%; height: auto; display: block; }
+button { font-family: inherit; }
+:focus-visible { outline: 2px solid #0B3D91; outline-offset: 2px; }
+.skip-link { position: absolute; left: -9999px; }
+.skip-link:focus { left: 8px; top: 8px; background: #fff; padding: 8px; z-index: 100; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
+.section { padding: 48px 0; }
+h1,h2,h3,h4 { line-height: 1.25; }
+.grid { display: grid; gap: 16px; }
+.grid-3 { grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); }
