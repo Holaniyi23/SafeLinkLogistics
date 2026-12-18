@@ -1,1 +1,3 @@
-.not-found { text-align: center; max-width: 500px; margin: 0 auto; }
+.not-found { text-align: center; max-width: 560px; margin: 64px auto; }
+.not-found h1 { font-size: 56px; margin: 0 0 12px; }
+.not-found p { color: #5A6473; font-size: 17px; margin: 0 0 24px; }

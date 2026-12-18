@@ -1,2 +1,8 @@
-.role-list { display: flex; flex-direction: column; gap: 12px; }
-.search-box { max-width: 400px; margin-bottom: 16px; }
+.role-list { display: flex; flex-direction: column; gap: 14px; }
+.search-box { max-width: 480px; margin-bottom: 24px; }
+.role-list .card { cursor: pointer; }
+.role-list .card summary { font-weight: 600; font-size: 16px; list-style: none; padding: 12px 0; cursor: pointer; }
+.role-list .card summary::-webkit-details-marker { display: none; }
+.role-list .card p { margin: 12px 0 8px; color: #5A6473; font-size: 14px; line-height: 1.5; }
+.role-list .card ul { list-style: disc; padding-left: 20px; margin: 0 0 12px; color: #1A1A1A; font-size: 14px; }
+.role-list .card li { margin-bottom: 4px; }

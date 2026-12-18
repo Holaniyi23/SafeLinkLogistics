@@ -1,2 +1,11 @@
-.story { max-width: 700px; }
-.values { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); }
+.value-grid { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); }
+.value-card { text-align: left; }
+.value-card h3 { margin: 12px 0 8px; font-size: 18px; }
+.value-card p { color: #5A6473; font-size: 14px; margin: 0; line-height: 1.6; }
+.operate-grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); margin-top: 24px; }
+.operate-card { border-left: 4px solid #0B3D91; padding-left: 16px; }
+.operate-card h3 { margin: 0 0 8px; font-size: 18px; }
+.operate-card p { color: #5A6473; font-size: 14px; margin: 0; }
+.about-story { max-width: 700px; margin: 0 auto 48px; }
+.about-story p { color: #5A6473; font-size: 17px; line-height: 1.7; margin: 0 0 16px; }
+.about-story h3 { font-size: 20px; margin: 24px 0 8px; }

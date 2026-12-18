@@ -1,3 +1,21 @@
+@import "./components/layout.styles.css";
+@import "./components/button.styles.css";
+@import "./components/card.styles.css";
+@import "./components/form.styles.css";
+@import "./components/icon.styles.css";
+
+@import "./pages/home.styles.css";
+@import "./pages/about.styles.css";
+@import "./pages/services.styles.css";
+@import "./pages/coverage.styles.css";
+@import "./pages/track.styles.css";
+@import "./pages/quote.styles.css";
+@import "./pages/careers.styles.css";
+@import "./pages/apply.styles.css";
+@import "./pages/privacy.styles.css";
+@import "./pages/terms.styles.css";
+@import "./pages/notfound.styles.css";
+
 * { box-sizing: border-box; }
 html, body, #root { margin: 0; padding: 0; }
 body {
@@ -5,17 +23,38 @@ body {
   color: #1A1A1A;
   background: #FFFFFF;
   line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
 }
 a { color: #0B3D91; text-decoration: none; }
 a:hover { text-decoration: underline; }
 img { max-width: 100%; height: auto; display: block; }
-button { font-family: inherit; }
+button { font-family: inherit; border: none; background: none; cursor: pointer; }
 :focus-visible { outline: 2px solid #0B3D91; outline-offset: 2px; }
 .skip-link { position: absolute; left: -9999px; }
-.skip-link:focus { left: 8px; top: 8px; background: #fff; padding: 8px; z-index: 100; }
+.skip-link:focus { left: 8px; top: 8px; background: #fff; padding: 8px; z-index: 100; color: #1A1A1A; }
 .container { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
-.section { padding: 48px 0; }
-h1,h2,h3,h4 { line-height: 1.25; }
+.section { padding: 64px 0; }
+.section-header { text-align: center; max-width: 700px; margin: 0 auto 48px; }
+.section-header h2 { font-size: 32px; font-weight: 700; margin: 0 0 12px; letter-spacing: -0.5px; }
+.section-header p { font-size: 17px; color: #5A6473; margin: 0; }
+h1,h2,h3,h4 { line-height: 1.25; font-weight: 700; }
+h1 { font-size: 40px; letter-spacing: -1px; }
+h2 { font-size: 32px; letter-spacing: -0.5px; }
+h3 { font-size: 22px; }
 .grid { display: grid; gap: 16px; }
 .grid-3 { grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); }
+.grid-2 { grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); }
+.placeholder-img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #E8F0FB;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #5A6473;
+  font-size: 14px;
+  font-weight: 500;
+  overflow: hidden;
+}

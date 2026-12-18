@@ -1,1 +1,2 @@
-.card { border: 1px solid #D9DEE7; border-radius: 8px; padding: 16px; background: #fff; }
+.card { border: 1px solid #D9DEE7; border-radius: 12px; padding: 24px; background: #fff; transition: box-shadow 0.2s; }
+.card:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
