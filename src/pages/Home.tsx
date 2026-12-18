@@ -1,4 +1,5 @@
 import { SEO, JsonLd } from "../components/common/SEO";
+import { HeroImage } from "../components/features/CareerPopup";
 import { Link } from "react-router-dom";
 
 const SERVICES = [
@@ -26,6 +27,9 @@ export default function Home() {
     <div>
       <SEO title="Home" description="Reliable logistics and supply chain services across the USA, UK and Europe. Freight, parcel, warehousing, last-mile delivery, customs support." path="/" />
       <JsonLd />
+      <div className="section hero-region">
+        <HeroImage alt="Safelink Logistics warehouse and fleet" />
+      </div>
       <section className="hero">
         <h1>Safe handling. Dependable links across your supply chain.</h1>
         <p>Safelink Logistics connects your business to the USA, United Kingdom and Europe with freight, parcel, warehousing, and supply chain services you can trust.</p>
@@ -58,17 +62,17 @@ export default function Home() {
         </div>
         <div className="coverage-grid">
           <div className="card">
-            <div className="placeholder-img">USA map placeholder</div>
+            <HeroImage alt="USA coverage map" className="hero-section-image" />
             <h3>United States</h3>
             <p>Nationwide freight, parcel, and last-mile coverage.</p>
           </div>
           <div className="card">
-            <div className="placeholder-img">UK map placeholder</div>
+            <HeroImage alt="UK coverage map" className="hero-section-image" />
             <h3>United Kingdom</h3>
             <p>UK-wide warehousing, fulfilment and distribution.</p>
           </div>
           <div className="card">
-            <div className="placeholder-img">Europe map placeholder</div>
+            <HeroImage alt="Europe coverage map" className="hero-section-image" />
             <h3>Europe</h3>
             <p>Cross-border freight and customs support across major markets.</p>
           </div>

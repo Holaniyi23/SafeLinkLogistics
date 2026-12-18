@@ -1,4 +1,5 @@
 import { SEO, JsonLd } from "../components/common/SEO";
+import { HeroImage } from "../components/features/CareerPopup";
 import { useState } from "react";
 
 const DEMO_RESULT = {
@@ -25,6 +26,9 @@ export default function Track() {
     <div className="section container">
       <SEO title="Track Shipment" description="Track your shipment with Safelink Logistics." path="/track" />
       <JsonLd />
+      <div className="section hero-region">
+        <HeroImage alt="Safelink Logistics tracking system" />
+      </div>
       <div className="section-header">
         <h1>Track a Shipment</h1>
         <p>Enter your tracking number to check the status of your shipment.</p>

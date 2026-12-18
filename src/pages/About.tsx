@@ -1,10 +1,28 @@
 import { SEO, JsonLd } from "../components/common/SEO";
+import { HeroImage } from "../components/features/CareerPopup";
+import { Link } from "react-router-dom";
+
+const VALUES = [
+  { title: "Security", body: "Vetted carriers, secure warehousing, and careful handling at every touchpoint." },
+  { title: "Reliability", body: "Dependable schedules and on-time delivery across every region we serve." },
+  { title: "Visibility", body: "Clear status updates from pickup to final delivery." },
+  { title: "Support", body: "Dedicated logistics experts ready to help with any question." },
+];
+
+const OPERATE = [
+  { title: "USA", body: "Nationwide freight, parcel, warehousing and last-mile delivery." },
+  { title: "United Kingdom", body: "UK-wide distribution, fulfilment and customs support." },
+  { title: "Europe", body: "Cross-border freight and cross-border documentation across major markets." },
+];
 
 export default function About() {
   return (
     <div className="section container">
       <SEO title="About Safelink Logistics" description="Learn about Safelink Logistics, our mission, values, and how we operate across the USA, UK and Europe." path="/about" />
       <JsonLd />
+      <div className="section hero-region">
+        <HeroImage alt="Safelink Logistics team and operations" />
+      </div>
       <div className="section-header">
         <h1>About Safelink Logistics</h1>
         <p>Connecting businesses across the USA, United Kingdom and Europe with safe, reliable logistics.</p>
@@ -16,38 +34,27 @@ export default function About() {
       </div>
       <h2>Our values</h2>
       <div className="value-grid">
-        <div className="value-card">
-          <h3>Security</h3>
-          <p>Vetted carriers, secure warehousing, and careful handling at every touchpoint.</p>
-        </div>
-        <div className="value-card">
-          <h3>Reliability</h3>
-          <p>Dependable schedules and on-time delivery across every region we serve.</p>
-        </div>
-        <div className="value-card">
-          <h3>Visibility</h3>
-          <p>Clear status updates from pickup to final delivery.</p>
-        </div>
-        <div className="value-card">
-          <h3>Support</h3>
-          <p>Dedicated logistics experts ready to help with any question.</p>
-        </div>
+        {VALUES.map((v) => (
+          <div className="value-card" key={v.title}>
+            <h3>{v.title}</h3>
+            <p>{v.body}</p>
+          </div>
+        ))}
       </div>
       <h2>How we operate across regions</h2>
       <div className="operate-grid">
-        <div className="operate-card">
-          <h3>USA</h3>
-          <p>Nationwide freight, parcel, warehousing and last-mile delivery.</p>
-        </div>
-        <div className="operate-card">
-          <h3>United Kingdom</h3>
-          <p>UK-wide distribution, fulfilment and customs support.</p>
-        </div>
-        <div className="operate-card">
-          <h3>Europe</h3>
-          <p>Cross-border freight and cross-border documentation across major markets.</p>
-        </div>
+        {OPERATE.map((r) => (
+          <div className="operate-card" key={r.title}>
+            <h3>{r.title}</h3>
+            <p>{r.body}</p>
+          </div>
+        ))}
       </div>
+      <section className="cta-band" style={{ marginTop: 48 }}>
+        <h2>Join our growing team</h2>
+        <p>We&rsquo;re hiring across the USA, UK and Europe.</p>
+        <Link className="btn btn-primary" to="/careers">View Careers</Link>
+      </section>
     </div>
   );
 }

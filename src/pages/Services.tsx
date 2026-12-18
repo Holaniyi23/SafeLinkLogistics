@@ -1,4 +1,6 @@
 import { SEO, JsonLd } from "../components/common/SEO";
+import { HeroImage } from "../components/features/CareerPopup";
+import { Link } from "react-router-dom";
 
 const SERVICES = [
   {
@@ -43,6 +45,9 @@ export default function Services() {
     <div className="section container">
       <SEO title="Services" description="Safelink Logistics services: domestic and international freight, parcel and express delivery, warehousing and fulfilment, supply chain management, last-mile delivery, customs and cross-border support." path="/services" />
       <JsonLd />
+      <div className="section hero-region">
+        <HeroImage alt="Safelink Logistics fleet in motion" />
+      </div>
       <div className="section-header">
         <h1>Our Services</h1>
         <p>End-to-end logistics and supply chain solutions for businesses of all sizes.</p>
@@ -60,6 +65,11 @@ export default function Services() {
           </div>
         ))}
       </div>
+      <section className="cta-band" style={{ marginTop: 48 }}>
+        <h2>Need a custom logistics solution?</h2>
+        <p>Get a quote tailored to your business needs.</p>
+        <Link className="btn btn-primary" to="/quote">Request a Quote</Link>
+      </section>
     </div>
   );
 }

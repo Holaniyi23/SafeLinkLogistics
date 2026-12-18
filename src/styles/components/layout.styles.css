@@ -16,3 +16,24 @@
 .footer-grid ul { list-style: none; padding: 0; margin: 0; }
 .footer-grid ul li { margin-bottom: 10px; }
 .footer-bottom { margin-top: 32px; border-top: 1px solid rgba(255,255,255,0.15); padding-top: 20px; color: #9FB4D4; font-size: 13px; text-align: center; }
+
+.modal-overlay {
+  position: fixed; inset: 0; background: rgba(0,0,0,0.55); display: flex; align-items: center;
+  justify-content: center; z-index: 1000; padding: 24px; animation: fadeIn 0.25s ease;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.modal {
+  background: #fff; border-radius: 12px; width: 100%; max-width: 520px; max-height: 90vh;
+  overflow-y: auto; position: relative; animation: slideUp 0.3s ease;
+}
+@keyframes slideUp { from { transform: translateY(20px); opacity: 0; } to { transform: none; opacity: 1; } }
+.modal-close {
+  position: absolute; top: 12px; right: 12px; background: none; border: none;
+  font-size: 24px; line-height: 1; cursor: pointer; color: #5A6473; padding: 4px;
+}
+.modal-close:hover { color: #1A1A1A; }
+.modal-title { font-size: 24px; margin: 24px 24px 8px; }
+.modal-subtitle { color: #5A6473; font-size: 15px; margin: 0 24px 24px; }
+.modal-form { margin: 0 24px 24px; display: flex; flex-direction: column; gap: 16px; }
+.modal-note { margin: 16px 24px 24px; font-size: 14px; color: #5A6473; text-align: center; }
+.modal-note a { color: #0B3D91; text-decoration: underline; }

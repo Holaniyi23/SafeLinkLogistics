@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { Turnstile } from "../components/features/Turnstile";
+import { HeroImage } from "../components/features/CareerPopup";
 import { SEO, JsonLd } from "../components/common/SEO";
 
 const SERVICES = [
@@ -102,10 +103,16 @@ export default function Quote() {
   };
 
   return (
-      <div className="section container">
+    <div className="section container">
       <SEO title="Get a Quote" description="Request a quote from Safelink Logistics for freight, parcel, warehousing, and other logistics services." path="/quote" />
       <JsonLd />
-      <h1>Get a Quote</h1>
+      <div className="section hero-region">
+        <HeroImage alt="Safelink Logistics quote request" />
+      </div>
+      <div className="section-header">
+        <h1>Get a Quote</h1>
+        <p>Request a custom logistics quote for your shipment.</p>
+      </div>
       {status === "success" && (
         <div className="success" role="status" aria-live="polite">{statusMessage}</div>
       )}
@@ -165,7 +172,7 @@ export default function Quote() {
           {fieldError("turnstileToken") && <span className="error">{fieldError("turnstileToken")}</span>}
           <input type="text" name="honeypot" tabIndex={-1} autoComplete="off" style={{ position: "absolute", left: "-9999px" }} />
         </div>
-        <button className="btn btn-primary" type="submit" disabled={isSending}>
+        <button className="btn btn-primary btn-full" type="submit" disabled={isSending}>
           {isSending ? "Sending..." : "Request Quote"}
         </button>
       </form>

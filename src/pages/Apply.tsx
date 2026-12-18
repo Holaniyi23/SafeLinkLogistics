@@ -3,6 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import { ROLES, COUNTRIES } from "../constants/roles";
 import { Turnstile } from "../components/features/Turnstile";
 import { SEO, JsonLd } from "../components/common/SEO";
+import { HeroImage } from "../components/features/CareerPopup";
 
 type FormData = {
   role: string;
@@ -164,6 +165,9 @@ export default function Apply() {
     <div className="section container">
       <SEO title="Apply" description="Apply for a position at Safelink Logistics." path="/apply" />
       <JsonLd />
+      <div className="section hero-region">
+        <HeroImage alt="Safelink Logistics application center" />
+      </div>
       <h1>Apply for a Position</h1>
       {status === "success" && (
         <div className="success" role="status" aria-live="polite">{statusMessage}</div>

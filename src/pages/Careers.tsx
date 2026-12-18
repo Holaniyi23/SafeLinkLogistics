@@ -1,6 +1,7 @@
 import { SEO, JsonLd } from "../components/common/SEO";
-import { useState } from "react";
+import { HeroImage } from "../components/features/CareerPopup";
 import { Link } from "react-router-dom";
+import { useState } from "react";
 import { ROLES } from "../constants/roles";
 
 export default function Careers() {
@@ -11,6 +12,9 @@ export default function Careers() {
     <div className="section container">
       <SEO title="Careers" description="Join Safelink Logistics. View open positions across the USA, UK and Europe." path="/careers" />
       <JsonLd />
+      <div className="section hero-region">
+        <HeroImage alt="Safelink Logistics team members" />
+      </div>
       <div className="section-header">
         <h1>Careers</h1>
         <p>We're hiring across operations, finance, customer support, and more. Join our team.</p>
@@ -38,13 +42,20 @@ export default function Careers() {
                   <li key={d}>{d}</li>
                 ))}
               </ul>
-              <Link className="btn btn-primary btn-full" to={`/apply?role=${r.id}`}>
-                Apply for {r.title}
-              </Link>
+              <div style={{ marginTop: 12 }}>
+                <Link className="btn btn-primary btn-full" to={`/apply?role=${r.id}`}>
+                  Apply for {r.title}
+                </Link>
+              </div>
             </details>
           ))}
         </div>
       )}
+      <section className="cta-band" style={{ marginTop: 48 }}>
+        <h2>Ready to apply?</h2>
+        <p>Submit your application directly.</p>
+        <button className="btn btn-primary btn-full">Open Application Form</button>
+      </section>
     </div>
   );
 }
