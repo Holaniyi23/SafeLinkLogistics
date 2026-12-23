@@ -36,7 +36,7 @@ export default function Home() {
           <HeroImage page="home" alt="Safelink Logistics warehouse and fleet" className="banner-img" />
           <div className="banner-overlay" />
           <div className="banner-content">
-            <h1>Safe handling. Dependable links across your supply chain.</h1>
+            <h1>Across your supply chain.</h1>
             <p>Safelink Logistics connects your business to the USA, United Kingdom and Europe with freight, parcel, warehousing, and supply chain services you can trust.</p>
             <div className="cta-group">
               <Link className="btn btn-secondary" to="/quote">Get a Quote</Link>

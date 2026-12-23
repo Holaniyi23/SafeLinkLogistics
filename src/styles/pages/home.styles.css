@@ -8,9 +8,13 @@
 .banner-content .btn-outline:hover { background: #fff; color: var(--primary, #0B2D6B); }
 
 @media (max-width: 768px) {
-  .hero-banner { height: 320px; }
-  .banner-content h1 { font-size: 28px; margin: 0 0 10px; }
-  .banner-content p { font-size: 15px; margin: 0 0 16px; }
+  .hero-region { margin: 0 16px 32px; padding: 0; border-radius: 20px; }
+  .hero-banner { height: 480px; margin-bottom: 0 !important; border-radius: 20px; }
+  .banner-img { object-position: 52% center; }
+  .banner-overlay { background: linear-gradient(180deg, rgba(8,35,85,0.35), rgba(11,45,107,0.48) 55%, rgba(11,45,107,0.7)); }
+  .banner-content { padding: 32px 24px 24px; justify-content: center; }
+  .banner-content h1 { max-width: 320px; font-size: 44px; line-height: 1.08; margin: 0 0 18px; }
+  .banner-content p { max-width: 320px; font-size: 16px; line-height: 1.5; margin: 0 0 18px; }
   .banner-content .cta-group { flex-direction: column; gap: 10px; width: 100%; }
   .banner-content .btn-secondary, .banner-content .btn-outline { flex: 1 1 auto; width: 100%; padding: 14px 20px; font-size: 16px; }
   .services-grid { grid-template-columns: 1fr; }
