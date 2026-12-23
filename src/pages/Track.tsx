@@ -56,13 +56,7 @@ export default function Track() {
             <p><strong>Origin:</strong> {DEMO_RESULT.origin}</p>
             <p><strong>Destination:</strong> {DEMO_RESULT.destination}</p>
             <p><strong>Estimated delivery:</strong> {DEMO_RESULT.eta}</p>
-            <p style={{ marginTop: 12, color: "#5A6473", fontSize: 13 }}>
-              TODO: replace demo result with real tracking API integration via services/.
-            </p>
           </div>
-        )}
-        {!showResult && (
-          <p style={{ color: "#5A6473", marginTop: 16 }}>Tracking API coming soon. Demo result shown above.</p>
         )}
       </div>
     </div>
