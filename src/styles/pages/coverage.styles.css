@@ -2,3 +2,12 @@
 .coverage-card h3 { margin: 14px 0 6px; font-size: 20px; color: var(--primary, #0B2D6B); }
 .coverage-card p { color: var(--textMuted, #5A6473); font-size: 14px; margin: 0; line-height: 1.6; }
 .region-cities { margin-top: 10px; color: var(--accent, #FF7A00); font-weight: 700; font-size: 13px; }
+
+@media (max-width: 768px) {
+  .coverage-grid { grid-template-columns: 1fr; }
+  .coverage-card h3 { font-size: 18px; }
+  .cta-band { padding: 32px 20px; }
+  .cta-band h2 { font-size: 24px; }
+  .cta-band p { font-size: 15px; }
+  .cta-band .btn-full { width: 100%; }
+}

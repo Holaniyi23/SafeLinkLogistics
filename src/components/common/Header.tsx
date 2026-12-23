@@ -1,5 +1,6 @@
-import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink, useLocation } from "react-router-dom";
 import logoImage from "../../assets/logo.png";
+import { useState } from "react";
 
 export function Logo() {
   return (
@@ -11,22 +12,33 @@ export function Logo() {
 }
 
 export function Header() {
+  const [mobileOpen, setMobileOpen] = useState(false);
+  const location = useLocation();
+
   return (
     <header className="site-header">
       <div className="container header-inner">
         <Logo />
-        <button className="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
-          &#x2630;
+        <button
+          className="mobile-menu-btn"
+          aria-label={mobileOpen ? "Close menu" : "Open menu"}
+          aria-expanded={mobileOpen}
+          onClick={() => setMobileOpen((prev) => !prev)}
+        >
+          {mobileOpen ? "✕" : "☰"}
         </button>
-        <nav aria-label="Primary">
+        <nav
+          aria-label="Primary"
+          className={`nav-wrap ${mobileOpen ? "open" : ""}`}
+        >
           <ul className="nav-list">
-            <li><NavLink to="/" end>Home</NavLink></li>
-            <li><NavLink to="/about">About</NavLink></li>
-            <li><NavLink to="/services">Services</NavLink></li>
-            <li><NavLink to="/coverage">Coverage</NavLink></li>
-            <li><NavLink to="/track">Track</NavLink></li>
-            <li><NavLink to="/quote">Get a Quote</NavLink></li>
-            <li><NavLink to="/careers">Careers</NavLink></li>
+            <li><NavLink to="/" end className={location.pathname === "/" ? "active" : ""} onClick={() => setMobileOpen(false)}>Home</NavLink></li>
+            <li><NavLink to="/about" className={location.pathname === "/about" ? "active" : ""} onClick={() => setMobileOpen(false)}>About</NavLink></li>
+            <li><NavLink to="/services" className={location.pathname === "/services" ? "active" : ""} onClick={() => setMobileOpen(false)}>Services</NavLink></li>
+            <li><NavLink to="/coverage" className={location.pathname === "/coverage" ? "active" : ""} onClick={() => setMobileOpen(false)}>Coverage</NavLink></li>
+            <li><NavLink to="/track" className={location.pathname === "/track" ? "active" : ""} onClick={() => setMobileOpen(false)}>Track</NavLink></li>
+            <li><NavLink to="/quote" className={location.pathname === "/quote" ? "active" : ""} onClick={() => setMobileOpen(false)}>Get a Quote</NavLink></li>
+            <li><NavLink to="/careers" className={location.pathname === "/careers" ? "active" : ""} onClick={() => setMobileOpen(false)}>Careers</NavLink></li>
           </ul>
         </nav>
       </div>

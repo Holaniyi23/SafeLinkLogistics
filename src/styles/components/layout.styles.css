@@ -62,6 +62,11 @@
 .modal-actions { display: flex; gap: 12px; justify-content: flex-end; margin: 0 24px 28px; }
 
 @media (max-width: 768px) {
-  .nav-list { display: none; }
+  .nav-wrap { position: absolute; inset: 0; z-index: 60; background: var(--white, #FFFFFF); flex-direction: column; padding: 0; }
+  .nav-wrap.open { display: block; }
+  .nav-list { display: flex; flex-direction: column; gap: 0; padding: 80px 16px 32px; margin: 0; width: 100%; }
+  .nav-list li { margin: 0; }
+  .nav-list a { display: block; padding: 14px 0; font-size: 17px; border-bottom: 1px solid var(--border, #E5E7EB); color: #1A1A1A; }
+  .nav-list a.active { color: var(--primary, #0B2D6B); }
   .mobile-menu-btn { display: flex; align-items: center; font-size: 24px; background: none; border: none; color: #1A1A1A; }
 }
