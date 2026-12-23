@@ -1,17 +1,26 @@
 import { Link, NavLink } from "react-router-dom";
+import logoImage from "../../assets/logo.png";
 
 export function Logo() {
-  return <span className="logo">Safelink Logistics</span>;
+  return (
+    <Link to="/" aria-label="Safelink Logistics home" className="logo">
+      <img src={logoImage} alt="Safelink Logistics" width="34" height="34" />
+      <span>Safelink Logistics</span>
+    </Link>
+  );
 }
 
 export function Header() {
   return (
     <header className="site-header">
       <div className="container header-inner">
-        <Link to="/" aria-label="Safelink Logistics home"><Logo /></Link>
+        <Logo />
+        <button className="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">
+          &#x2630;
+        </button>
         <nav aria-label="Primary">
           <ul className="nav-list">
-            <li><NavLink to="/">Home</NavLink></li>
+            <li><NavLink to="/" end>Home</NavLink></li>
             <li><NavLink to="/about">About</NavLink></li>
             <li><NavLink to="/services">Services</NavLink></li>
             <li><NavLink to="/coverage">Coverage</NavLink></li>
@@ -29,13 +38,16 @@ export function Footer() {
   return (
     <footer className="site-footer">
       <div className="container footer-grid">
-        <div>
-          <strong>Safelink Logistics</strong>
-          <p>Reliable logistics across the USA, UK and Europe.</p>
+        <div className="footer-brand">
+          <Link to="/" aria-label="Safelink Logistics home" className="logo">
+            <img src={logoImage} alt="Safelink Logistics" width="30" height="30" />
+            <span>Safelink Logistics</span>
+          </Link>
+          <p>Reliable freight, parcel, warehousing, and supply chain services across the USA, United Kingdom and Europe.</p>
         </div>
         <div>
           <h4>Services</h4>
-          <ul><li>Freight</li><li>Parcel & Express</li><li>Warehousing</li><li>Supply Chain</li><li>Last-mile</li><li>Customs</li></ul>
+          <ul><li>Freight</li><li>Parcel &amp; Express</li><li>Warehousing</li><li>Supply Chain</li><li>Last-mile</li><li>Customs</li></ul>
         </div>
         <div>
           <h4>Regions</h4>
@@ -45,8 +57,8 @@ export function Footer() {
           <h4>Company</h4>
           <ul>
             <li><Link to="/careers">Careers</Link></li>
-            <li><Link to="/privacy">Privacy</Link></li>
-            <li><Link to="/terms">Terms</Link></li>
+            <li><Link to="/privacy">Privacy Policy</Link></li>
+            <li><Link to="/terms">Terms of Service</Link></li>
             <li><Link to="/quote">Contact</Link></li>
           </ul>
         </div>

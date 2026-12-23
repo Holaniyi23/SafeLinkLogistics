@@ -3,7 +3,7 @@
 .value-card h3 { margin: 12px 0 8px; font-size: 18px; }
 .value-card p { color: #5A6473; font-size: 14px; margin: 0; line-height: 1.6; }
 .operate-grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); margin-top: 24px; }
-.operate-card { border-left: 4px solid #0B3D91; padding-left: 16px; }
+.operate-card { border-left: 4px solid var(--primary, #0B2D6B); padding-left: 16px; }
 .operate-card h3 { margin: 0 0 8px; font-size: 18px; }
 .operate-card p { color: #5A6473; font-size: 14px; margin: 0; }
 .about-story { max-width: 700px; margin: 0 auto 48px; }

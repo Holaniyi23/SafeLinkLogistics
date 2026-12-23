@@ -166,7 +166,7 @@ export default function Apply() {
       <SEO title="Apply" description="Apply for a position at Safelink Logistics." path="/apply" />
       <JsonLd />
       <div className="section hero-region">
-        <HeroImage alt="Safelink Logistics application center" />
+        <HeroImage page="apply" alt="Safelink Logistics application center" />
       </div>
       <h1>Apply for a Position</h1>
       {status === "success" && (

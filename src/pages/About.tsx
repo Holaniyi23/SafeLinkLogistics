@@ -21,7 +21,7 @@ export default function About() {
       <SEO title="About Safelink Logistics" description="Learn about Safelink Logistics, our mission, values, and how we operate across the USA, UK and Europe." path="/about" />
       <JsonLd />
       <div className="section hero-region">
-        <HeroImage alt="Safelink Logistics team and operations" />
+        <HeroImage page="about" alt="Safelink Logistics team and operations" />
       </div>
       <div className="section-header">
         <h1>About Safelink Logistics</h1>

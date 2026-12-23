@@ -1,4 +1,4 @@
-.coverage-grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); }
-.coverage-card h3 { margin: 14px 0 6px; font-size: 20px; color: #0B3D91; }
-.coverage-card p { color: #5A6473; font-size: 14px; margin: 0; line-height: 1.6; }
-.region-cities { margin-top: 10px; color: #0B3D91; font-weight: 600; font-size: 13px; }
+.coverage-grid { display: grid; gap: 24px; grid-template-columns: repeat(auto-fit,minmax(320px,1fr)); margin-top: 8px; }
+.coverage-card h3 { margin: 14px 0 6px; font-size: 20px; color: var(--primary, #0B2D6B); }
+.coverage-card p { color: var(--textMuted, #5A6473); font-size: 14px; margin: 0; line-height: 1.6; }
+.region-cities { margin-top: 10px; color: var(--accent, #FF7A00); font-weight: 700; font-size: 13px; }

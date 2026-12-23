@@ -1,2 +1,9 @@
-.card { border: 1px solid #D9DEE7; border-radius: 12px; padding: 24px; background: #fff; transition: box-shadow 0.2s; }
-.card:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.06); }
+.card {
+  border: 1px solid var(--border, #E5E7EB);
+  border-radius: 12px;
+  padding: 24px;
+  background: var(--white, #FFFFFF);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+.card:hover { box-shadow: 0 12px 28px rgba(0,0,0,0.06); transform: translateY(-2px); }
+.card.featured { border-color: var(--primary, #0B2D6B); }

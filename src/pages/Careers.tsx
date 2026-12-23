@@ -13,7 +13,7 @@ export default function Careers() {
       <SEO title="Careers" description="Join Safelink Logistics. View open positions across the USA, UK and Europe." path="/careers" />
       <JsonLd />
       <div className="section hero-region">
-        <HeroImage alt="Safelink Logistics team members" />
+        <HeroImage page="careers" alt="Safelink Logistics team members" />
       </div>
       <div className="section-header">
         <h1>Careers</h1>

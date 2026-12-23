@@ -1,1 +1,13 @@
-.icon { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 10px; background: #E8F0FB; color: #0B3D91; font-size: 24px; }
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  background: var(--bgAlt, #E5E7EB);
+  color: var(--primary, #0B2D6B);
+  font-size: 26px;
+}
+.icon-accent { background: var(--accentLight, #FFF4E6); color: var(--accent, #FF7A00); }
+.icon-trust { background: var(--primaryLight, #EAF0FA); color: var(--primary, #0B2D6B); }

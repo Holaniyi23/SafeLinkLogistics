@@ -26,7 +26,7 @@ export default function Coverage() {
       <SEO title="Coverage" description="Safelink Logistics coverage across the USA, United Kingdom and European countries." path="/coverage" />
       <JsonLd />
       <div className="section hero-region">
-        <HeroImage alt="Safelink Logistics global coverage map" />
+        <HeroImage page="coverage" alt="Safelink Logistics global coverage map" />
       </div>
       <div className="section-header">
         <h1>Coverage</h1>
@@ -35,7 +35,7 @@ export default function Coverage() {
       <div className="coverage-grid">
         {REGIONS.map((r) => (
           <div className="card coverage-card" key={r.title}>
-            <HeroImage alt={`${r.title} region`} className="hero-section-image" />
+            <HeroImage page="coverage" alt={`${r.title} region`} className="hero-section-image" />
             <h3>{r.title}</h3>
             <p>{r.desc}</p>
             <p className="region-cities">{r.cities.join(", ")}</p>

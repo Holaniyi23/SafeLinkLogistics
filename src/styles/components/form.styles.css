@@ -1,11 +1,11 @@
-input, select, textarea { width: 100%; padding: 12px 14px; border: 1px solid #D9DEE7; border-radius: 8px; font: inherit; font-size: 15px; background: #fff; }
-input:focus, select:focus, textarea:focus { border-color: #0B3D91; outline: none; }
-.field { margin-bottom: 18px; }
-.field label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px; color: #1A1A1A; }
+input, select, textarea { width: 100%; padding: 12px 14px; border: 1px solid var(--border, #E5E7EB); border-radius: 8px; font: inherit; font-size: 15px; background: var(--white, #fff); }
+input:focus, select:focus, textarea:focus { border-color: var(--primary, #0B2D6B); outline: none; ring: 2px solid var(--primary, #0B2D6B); }
+.field { margin-bottom: 20px; }
+.field label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 14px; color: #1A1A1A; }
 .field input[type="checkbox"] { width: auto; }
-.error { color: #C5221F; font-size: 13px; margin-top: 4px; display: block; }
-.success { color: #1E8E3E; font-size: 14px; margin-top: 4px; display: block; }
-.file-hint { font-size: 13px; color: #5A6473; margin-top: 4px; display: block; }
+.error { color: var(--danger, #C5221F); font-size: 13px; margin-top: 6px; display: block; }
+.success { color: var(--success, #1E8E3E); font-size: 14px; margin-top: 6px; display: block; }
+.file-hint { font-size: 13px; color: var(--textMuted, #5A6473); margin-top: 6px; display: block; }
 .checkbox-field { display: flex; align-items: flex-start; gap: 10px; }
-.checkbox-field input { width: auto; margin-top: 2px; }
+.checkbox-field input { width: auto; margin-top: 3px; }
 .checkbox-field label { margin-bottom: 0; font-weight: 500; font-size: 14px; }

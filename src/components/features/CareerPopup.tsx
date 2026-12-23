@@ -1,5 +1,23 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import homeBanner from "../../assets/homePage.jpg";
+import coverageBanner from "../../assets/homepage2.jpg";
+import trackBanner from "../../assets/track.jpg";
+
+const HERO_IMAGES: Record<string, string> = {
+  home: homeBanner,
+  about: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80",
+  services: "https://images.unsplash.com/photo-1504307651254-35680f356bae?w=1200&q=80",
+  coverage: coverageBanner,
+  track: trackBanner,
+  quote: "https://images.unsplash.com/photo-1566576912321-d58dd7a3f46f?w=1200&q=80",
+  careers: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80",
+  apply: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?w=1200&q=80",
+  privacy: "https://images.unsplash.com/photo-1563986768609-322da13575f3?w=1200&q=80",
+  terms: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=1200&q=80",
+  notfound: "https://images.unsplash.com/photo-1553877522-43269d4ea984?w=1200&q=80",
+  default: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=1200&q=80",
+};
 
 export function CareerPopup() {
   const [open, setOpen] = useState(false);
@@ -143,10 +161,11 @@ export function CareerPopup() {
   );
 }
 
-export function HeroImage({ alt, className }: { alt: string; className?: string }) {
+export function HeroImage({ page = "default", alt = "Safelink Logistics", className, src }: { page?: string; alt?: string; className?: string; src?: string }) {
+  const imageSrc = src || HERO_IMAGES[page] || HERO_IMAGES.default;
   return (
     <img
-      src="/hero.png"
+      src={imageSrc}
       alt={alt}
       className={`hero-image ${className || ""}`}
       loading="lazy"

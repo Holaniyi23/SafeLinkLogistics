@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Header, Footer } from "./components/common/Header";
-import { CookieNotice } from "./components/common/CookieNotice";
+import { PrivacyNotice } from "./components/common/PrivacyNotice";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Services from "./pages/Services";
@@ -33,7 +33,7 @@ export default function App() {
         </Routes>
       </main>
       <Footer />
-      <CookieNotice />
+      <PrivacyNotice />
     </BrowserRouter>
   );
 }

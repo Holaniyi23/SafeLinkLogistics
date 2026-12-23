@@ -8,7 +8,7 @@ export default function Privacy() {
       <SEO title="Privacy Policy" description="Safelink Logistics privacy policy." path="/privacy" />
       <JsonLd />
       <div className="section hero-region">
-        <HeroImage alt="Safelink Logistics privacy commitment" />
+        <HeroImage page="privacy" alt="Safelink Logistics privacy commitment" />
       </div>
       <div className="section-header">
         <h1>Privacy Policy</h1>

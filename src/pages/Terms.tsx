@@ -8,7 +8,7 @@ export default function Terms() {
       <SEO title="Terms of Service" description="Safelink Logistics terms of service." path="/terms" />
       <JsonLd />
       <div className="section hero-region">
-        <HeroImage alt="Safelink Logistics terms of service" />
+        <HeroImage page="terms" alt="Safelink Logistics terms of service" />
       </div>
       <div className="section-header">
         <h1>Terms of Service</h1>

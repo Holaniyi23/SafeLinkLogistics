@@ -107,7 +107,7 @@ export default function Quote() {
       <SEO title="Get a Quote" description="Request a quote from Safelink Logistics for freight, parcel, warehousing, and other logistics services." path="/quote" />
       <JsonLd />
       <div className="section hero-region">
-        <HeroImage alt="Safelink Logistics quote request" />
+        <HeroImage page="quote" alt="Safelink Logistics quote request" />
       </div>
       <div className="section-header">
         <h1>Get a Quote</h1>

@@ -27,11 +27,14 @@ export default function Track() {
       <SEO title="Track Shipment" description="Track your shipment with Safelink Logistics." path="/track" />
       <JsonLd />
       <div className="section hero-region">
-        <HeroImage alt="Safelink Logistics tracking system" />
-      </div>
-      <div className="section-header">
-        <h1>Track a Shipment</h1>
-        <p>Enter your tracking number to check the status of your shipment.</p>
+        <div className="hero-banner" style={{ position: "relative", borderRadius: 16, overflow: "hidden", marginBottom: 32, height: 300 }}>
+          <HeroImage page="track" alt="Safelink Logistics tracking system" className="banner-img" />
+          <div className="banner-overlay" />
+          <div className="banner-content">
+            <h1>Track a Shipment</h1>
+            <p>Enter your tracking number to check the status of your shipment.</p>
+          </div>
+        </div>
       </div>
       <div className="track-wrap">
         <form onSubmit={handleSubmit} className="track-input-group" noValidate>
